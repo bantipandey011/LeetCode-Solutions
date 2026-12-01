@@ -1,26 +1,39 @@
-# LeetCode-Solutions
-My LeetCode DSA solutions in Java programming
+# LeetCode Solutions 💻
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0001-two-sum](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0001-two-sum) |
-## Hash Table
-|  |
-| ------- |
-| [0001-two-sum](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0001-two-sum) |
-## Linked List
-|  |
-| ------- |
-| [0002-add-two-numbers](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
-## Math
-|  |
-| ------- |
-| [0002-add-two-numbers](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
-## Recursion
-|  |
-| ------- |
-| [0002-add-two-numbers](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
-<!---LeetCode Topics End-->
+Welcome to my LeetCode Solutions repository!
+
+This repository contains my solutions to Data Structures and Algorithms (DSA) problems using Java. I regularly practice coding problems to improve my problem-solving and programming skills.
+
+## 🚀 Language Used
+
+- Java
+
+## 📚 Topics Covered
+
+- Arrays
+- Strings
+- Searching and Sorting
+- HashMap
+- Two Pointers
+- Recursion
+- Basic Mathematics
+- Problem Solving
+
+## 🎯 Goals
+
+- Improve DSA concepts.
+- Develop logical thinking.
+- Practice coding consistently.
+- Prepare for technical interviews.
+
+## 👨‍💻 Coding Profiles
+
+- **GitHub:** [bantipandey011](https://github.com/bantipandey011)
+- **LeetCode:** [Banti Pandey](https://leetcode.com/u/Bantipandey011/)
+- **GeeksforGeeks:** [My Profile](https://www.geeksforgeeks.org/profile/sonupandep5ak)
+
+---
+
+⭐ If you find this repository useful, feel free to explore my solutions!
+
+**Author: Banti Pandey**
