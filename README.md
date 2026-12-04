@@ -37,3 +37,11 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 ⭐ If you find this repository useful, feel free to explore my solutions!
 
 **Author: Banti Pandey**
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0172-factorial-trailing-zeroes](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
+<!---LeetCode Topics End-->
