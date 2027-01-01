@@ -48,10 +48,12 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0112-path-sum) |
+| [0938-range-sum-of-bst](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0112-path-sum) |
+| [0938-range-sum-of-bst](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -60,4 +62,9 @@ This repository contains my solutions to Data Structures and Algorithms (DSA) pr
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0112-path-sum) |
+| [0938-range-sum-of-bst](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0938-range-sum-of-bst](https://github.com/bantipandey011/LeetCode-Solutions/tree/master/0938-range-sum-of-bst) |
 <!---LeetCode Topics End-->
